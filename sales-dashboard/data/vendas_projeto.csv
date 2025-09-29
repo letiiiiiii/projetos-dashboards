@@ -1,0 +1,201 @@
+ID_Venda,Data_Venda,Produto,Categoria,Quantidade,Preco_Unitario,Valor_Total,Cliente,Cidade
+1,05/10/2023,Mouse,Periféricos,5,3105.55,15527.75,Cliente 37,Recife
+2,05/12/2023,HD Externo,Armazenamento,1,4983.48,4983.48,Cliente 10,São Paulo
+3,04/24/2024,Teclado,Periféricos,2,3691.2,7382.4,Cliente 46,São Paulo
+4,06/08/2024,Cadeira Gamer,Móveis,4,3747.01,14988.04,Cliente 39,Rio de Janeiro
+5,09/03/2024,Mouse,Periféricos,4,622.49,2489.96,Cliente 24,Fortaleza
+6,04/30/2023,Smartphone,Telefonia,4,1718.87,6875.48,Cliente 23,Rio de Janeiro
+7,05/04/2023,Headset,Periféricos,2,2989.57,5979.14,Cliente 17,Porto Alegre
+8,01/11/2024,Webcam,Periféricos,5,3408.1,17040.5,Cliente 42,Curitiba
+9,07/01/2024,Monitor,Informática,5,3200.6,16003.0,Cliente 3,Manaus
+10,04/30/2024,Teclado,Periféricos,1,3954.13,3954.13,Cliente 45,Fortaleza
+11,04/03/2024,Headset,Periféricos,3,2469.87,7409.61,Cliente 37,Belo Horizonte
+12,03/07/2023,Smartphone,Telefonia,2,2056.78,4113.56,Cliente 20,Curitiba
+13,07/20/2023,Mouse,Periféricos,5,3064.6,15323.0,Cliente 27,Fortaleza
+14,04/05/2024,Mouse,Periféricos,1,720.46,720.46,Cliente 41,São Paulo
+15,01/27/2023,Cadeira Gamer,Móveis,1,1132.09,1132.09,Cliente 8,Fortaleza
+16,02/27/2023,Webcam,Periféricos,1,3158.02,3158.02,Cliente 50,São Paulo
+17,07/03/2024,HD Externo,Armazenamento,3,1353.73,4061.19,Cliente 43,São Paulo
+18,04/21/2024,Mouse,Periféricos,1,275.34,275.34,Cliente 3,Brasília
+19,02/24/2024,Webcam,Periféricos,2,2875.1,5750.2,Cliente 37,Fortaleza
+20,06/08/2024,Mouse,Periféricos,1,4642.17,4642.17,Cliente 12,Rio de Janeiro
+21,08/25/2023,Impressora,Escritório,4,2154.38,8617.52,Cliente 9,Recife
+22,02/23/2023,Cadeira Gamer,Móveis,5,2246.54,11232.7,Cliente 31,Curitiba
+23,04/27/2024,Monitor,Informática,1,1414.51,1414.51,Cliente 50,Belo Horizonte
+24,06/17/2023,Impressora,Escritório,4,1598.33,6393.32,Cliente 28,Manaus
+25,02/26/2023,Smartphone,Telefonia,4,3129.88,12519.52,Cliente 2,Curitiba
+26,06/19/2023,Notebook,Informática,1,2488.2,2488.2,Cliente 11,Salvador
+27,06/09/2023,Smartphone,Telefonia,4,388.01,1552.04,Cliente 34,Manaus
+28,02/26/2024,Teclado,Periféricos,1,2237.8,2237.8,Cliente 2,Salvador
+29,06/02/2023,Mouse,Periféricos,5,1964.69,9823.45,Cliente 39,Curitiba
+30,04/15/2023,Notebook,Informática,5,857.82,4289.1,Cliente 15,Brasília
+31,05/16/2024,Impressora,Escritório,2,835.46,1670.92,Cliente 7,Porto Alegre
+32,08/14/2024,Cadeira Gamer,Móveis,1,3132.92,3132.92,Cliente 8,Belo Horizonte
+33,06/17/2024,Monitor,Informática,1,1743.92,1743.92,Cliente 18,Fortaleza
+34,11/22/2023,Smartphone,Telefonia,2,4420.8,8841.6,Cliente 5,Porto Alegre
+35,07/05/2023,Monitor,Informática,5,2250.66,11253.3,Cliente 45,São Paulo
+36,09/07/2024,Teclado,Periféricos,5,657.81,3289.05,Cliente 31,Manaus
+37,07/22/2023,Cadeira Gamer,Móveis,2,986.76,1973.52,Cliente 17,Recife
+38,08/19/2024,Headset,Periféricos,4,1858.09,7432.36,Cliente 2,Porto Alegre
+39,10/19/2023,Headset,Periféricos,1,2125.24,2125.24,Cliente 25,Manaus
+40,04/29/2023,Monitor,Informática,5,1601.69,8008.45,Cliente 27,Fortaleza
+41,12/08/2023,Teclado,Periféricos,5,1260.16,6300.8,Cliente 12,Curitiba
+42,05/21/2024,HD Externo,Armazenamento,1,2962.5,2962.5,Cliente 9,Manaus
+43,01/28/2024,Cadeira Gamer,Móveis,5,3165.92,15829.6,Cliente 7,São Paulo
+44,07/29/2023,Teclado,Periféricos,5,2150.67,10753.35,Cliente 16,Brasília
+45,04/06/2023,Headset,Periféricos,4,2425.51,9702.04,Cliente 4,Brasília
+46,11/17/2023,Teclado,Periféricos,5,911.14,4555.7,Cliente 46,Fortaleza
+47,02/17/2023,Impressora,Escritório,1,1847.05,1847.05,Cliente 11,Rio de Janeiro
+48,08/02/2024,Monitor,Informática,3,4955.64,14866.92,Cliente 30,Curitiba
+49,09/12/2023,Mouse,Periféricos,2,238.97,477.94,Cliente 36,Recife
+50,07/01/2024,Notebook,Informática,5,4721.06,23605.3,Cliente 24,Rio de Janeiro
+51,07/07/2023,Mouse,Periféricos,3,1720.72,5162.16,Cliente 1,Fortaleza
+52,06/08/2023,Teclado,Periféricos,5,1306.77,6533.85,Cliente 35,Manaus
+53,06/04/2024,Teclado,Periféricos,3,141.16,423.48,Cliente 50,Salvador
+54,01/29/2024,Mouse,Periféricos,2,87.29,174.58,Cliente 5,Manaus
+55,03/06/2023,Teclado,Periféricos,5,4676.43,23382.15,Cliente 12,Belo Horizonte
+56,06/10/2023,Webcam,Periféricos,4,3699.56,14798.24,Cliente 1,Porto Alegre
+57,03/05/2023,Notebook,Informática,4,1772.24,7088.96,Cliente 21,Salvador
+58,12/12/2023,Mouse,Periféricos,2,4986.07,9972.14,Cliente 5,São Paulo
+59,09/06/2024,Monitor,Informática,2,3046.2,6092.4,Cliente 47,Curitiba
+60,05/07/2024,Mouse,Periféricos,1,4801.03,4801.03,Cliente 9,Manaus
+61,05/29/2023,Webcam,Periféricos,2,2416.34,4832.68,Cliente 42,Belo Horizonte
+62,10/12/2023,Webcam,Periféricos,5,4001.62,20008.1,Cliente 3,Fortaleza
+63,05/28/2023,Cadeira Gamer,Móveis,2,914.42,1828.84,Cliente 13,Fortaleza
+64,02/06/2024,Cadeira Gamer,Móveis,2,3115.96,6231.92,Cliente 31,Brasília
+65,03/28/2023,Smartphone,Telefonia,4,1223.0,4892.0,Cliente 15,São Paulo
+66,07/19/2024,Notebook,Informática,1,774.16,774.16,Cliente 17,Porto Alegre
+67,03/24/2023,Headset,Periféricos,3,3774.72,11324.16,Cliente 28,Fortaleza
+68,03/24/2023,Mouse,Periféricos,2,720.04,1440.08,Cliente 27,Belo Horizonte
+69,06/28/2024,Notebook,Informática,3,2788.99,8366.97,Cliente 4,São Paulo
+70,02/02/2024,Cadeira Gamer,Móveis,2,598.93,1197.86,Cliente 7,Curitiba
+71,07/14/2024,HD Externo,Armazenamento,2,4369.22,8738.44,Cliente 31,Salvador
+72,09/10/2024,Headset,Periféricos,1,4708.36,4708.36,Cliente 7,Salvador
+73,12/11/2023,Mouse,Periféricos,4,4765.94,19063.76,Cliente 41,Recife
+74,07/29/2023,Smartphone,Telefonia,4,2710.2,10840.8,Cliente 15,Salvador
+75,02/18/2023,Notebook,Informática,5,1996.87,9984.35,Cliente 8,São Paulo
+76,01/18/2024,Mouse,Periféricos,4,3943.51,15774.04,Cliente 46,Salvador
+77,08/20/2024,Webcam,Periféricos,2,1434.4,2868.8,Cliente 3,Rio de Janeiro
+78,05/23/2024,Mouse,Periféricos,2,929.07,1858.14,Cliente 48,Rio de Janeiro
+79,08/01/2023,Headset,Periféricos,1,1779.82,1779.82,Cliente 44,Porto Alegre
+80,06/02/2023,Impressora,Escritório,1,4967.27,4967.27,Cliente 41,Recife
+81,05/27/2023,HD Externo,Armazenamento,3,216.42,649.26,Cliente 18,São Paulo
+82,11/26/2023,Webcam,Periféricos,5,267.95,1339.75,Cliente 42,Salvador
+83,10/05/2023,Notebook,Informática,1,666.22,666.22,Cliente 21,Salvador
+84,03/22/2023,Headset,Periféricos,4,3659.95,14639.8,Cliente 5,Manaus
+85,03/03/2023,Monitor,Informática,5,2806.86,14034.3,Cliente 4,Brasília
+86,07/16/2023,Smartphone,Telefonia,5,3857.2,19286.0,Cliente 23,São Paulo
+87,01/01/2024,Mouse,Periféricos,3,3359.65,10078.95,Cliente 44,Belo Horizonte
+88,03/07/2024,Webcam,Periféricos,1,370.16,370.16,Cliente 24,Rio de Janeiro
+89,07/16/2023,Impressora,Escritório,4,1264.38,5057.52,Cliente 10,Fortaleza
+90,02/29/2024,Impressora,Escritório,3,4780.9,14342.7,Cliente 25,Brasília
+91,07/15/2023,Teclado,Periféricos,4,3379.22,13516.88,Cliente 49,Belo Horizonte
+92,05/10/2024,Teclado,Periféricos,2,4752.9,9505.8,Cliente 2,Belo Horizonte
+93,05/02/2023,Cadeira Gamer,Móveis,5,3935.28,19676.4,Cliente 17,Brasília
+94,06/05/2024,Smartphone,Telefonia,4,276.19,1104.76,Cliente 15,Salvador
+95,04/25/2023,Cadeira Gamer,Móveis,5,2332.56,11662.8,Cliente 5,Porto Alegre
+96,07/04/2023,Smartphone,Telefonia,3,2374.52,7123.56,Cliente 13,Porto Alegre
+97,02/12/2023,HD Externo,Armazenamento,3,4410.17,13230.51,Cliente 19,São Paulo
+98,03/08/2024,Smartphone,Telefonia,5,1927.71,9638.55,Cliente 12,Porto Alegre
+99,05/25/2024,Notebook,Informática,3,4704.54,14113.62,Cliente 17,Manaus
+100,02/24/2023,Monitor,Informática,4,1391.36,5565.44,Cliente 14,Manaus
+101,10/10/2023,Notebook,Informática,2,253.52,507.04,Cliente 36,Manaus
+102,06/11/2023,Impressora,Escritório,3,3412.88,10238.64,Cliente 11,Recife
+103,07/13/2023,Headset,Periféricos,3,3512.91,10538.73,Cliente 34,Rio de Janeiro
+104,07/28/2024,Smartphone,Telefonia,3,3686.2,11058.6,Cliente 24,Salvador
+105,09/27/2023,Notebook,Informática,4,4405.41,17621.64,Cliente 29,São Paulo
+106,04/07/2023,Mouse,Periféricos,3,3361.56,10084.68,Cliente 46,Fortaleza
+107,08/13/2023,Teclado,Periféricos,1,2707.46,2707.46,Cliente 45,Manaus
+108,08/22/2023,Cadeira Gamer,Móveis,1,1382.82,1382.82,Cliente 48,Manaus
+109,09/25/2023,Notebook,Informática,5,3744.96,18724.8,Cliente 5,Curitiba
+110,04/25/2024,Headset,Periféricos,5,2322.91,11614.55,Cliente 11,Fortaleza
+111,05/31/2024,Mouse,Periféricos,5,1695.8,8479.0,Cliente 25,Curitiba
+112,04/25/2023,Smartphone,Telefonia,1,3516.38,3516.38,Cliente 12,Recife
+113,06/04/2023,Monitor,Informática,4,2744.58,10978.32,Cliente 4,Belo Horizonte
+114,07/17/2023,Teclado,Periféricos,4,3160.64,12642.56,Cliente 43,Rio de Janeiro
+115,05/09/2024,Smartphone,Telefonia,1,1634.69,1634.69,Cliente 9,Belo Horizonte
+116,09/20/2023,Monitor,Informática,5,4292.01,21460.05,Cliente 22,Fortaleza
+117,07/08/2024,Monitor,Informática,5,4832.28,24161.4,Cliente 28,Porto Alegre
+118,04/24/2024,Mouse,Periféricos,4,1276.33,5105.32,Cliente 11,Brasília
+119,01/27/2023,Smartphone,Telefonia,4,758.0,3032.0,Cliente 33,Brasília
+120,03/17/2023,Impressora,Escritório,1,357.3,357.3,Cliente 11,São Paulo
+121,01/05/2023,Cadeira Gamer,Móveis,4,4227.74,16910.96,Cliente 2,Rio de Janeiro
+122,08/04/2024,Mouse,Periféricos,5,1210.13,6050.65,Cliente 20,Porto Alegre
+123,03/21/2023,Headset,Periféricos,5,1398.03,6990.15,Cliente 22,Manaus
+124,07/07/2024,Webcam,Periféricos,1,3977.9,3977.9,Cliente 10,Fortaleza
+125,07/10/2024,Cadeira Gamer,Móveis,1,1266.46,1266.46,Cliente 34,São Paulo
+126,05/29/2023,Headset,Periféricos,5,2478.16,12390.8,Cliente 3,Belo Horizonte
+127,02/09/2024,Smartphone,Telefonia,3,4759.4,14278.2,Cliente 34,Salvador
+128,08/12/2023,Mouse,Periféricos,1,4609.59,4609.59,Cliente 2,Salvador
+129,06/01/2024,Monitor,Informática,2,2160.96,4321.92,Cliente 32,Curitiba
+130,12/08/2023,Cadeira Gamer,Móveis,3,3909.74,11729.22,Cliente 3,Recife
+131,02/16/2024,Headset,Periféricos,2,4817.66,9635.32,Cliente 42,Belo Horizonte
+132,07/04/2024,Webcam,Periféricos,4,4816.13,19264.52,Cliente 23,Fortaleza
+133,01/17/2023,Monitor,Informática,4,4971.53,19886.12,Cliente 30,Fortaleza
+134,04/15/2024,Cadeira Gamer,Móveis,2,862.89,1725.78,Cliente 35,Brasília
+135,06/19/2024,Smartphone,Telefonia,2,126.24,252.48,Cliente 39,Belo Horizonte
+136,11/27/2023,Mouse,Periféricos,1,4330.35,4330.35,Cliente 24,Salvador
+137,01/18/2024,Mouse,Periféricos,2,1999.42,3998.84,Cliente 11,São Paulo
+138,05/02/2024,Headset,Periféricos,5,3973.78,19868.9,Cliente 43,Salvador
+139,04/26/2023,Cadeira Gamer,Móveis,4,4098.03,16392.12,Cliente 44,Belo Horizonte
+140,10/19/2023,Webcam,Periféricos,3,4479.46,13438.38,Cliente 1,Salvador
+141,01/16/2023,Notebook,Informática,2,1185.65,2371.3,Cliente 13,Curitiba
+142,01/29/2023,Cadeira Gamer,Móveis,4,3846.77,15387.08,Cliente 11,Salvador
+143,12/19/2023,Notebook,Informática,1,4238.78,4238.78,Cliente 40,Belo Horizonte
+144,08/04/2023,Mouse,Periféricos,1,248.79,248.79,Cliente 21,Belo Horizonte
+145,06/03/2023,Impressora,Escritório,1,89.59,89.59,Cliente 35,Manaus
+146,04/27/2024,Impressora,Escritório,5,4303.21,21516.05,Cliente 4,Salvador
+147,06/26/2023,Impressora,Escritório,3,264.48,793.44,Cliente 23,Recife
+148,08/02/2023,Smartphone,Telefonia,5,3588.13,17940.65,Cliente 22,Brasília
+149,05/17/2024,Webcam,Periféricos,4,475.45,1901.8,Cliente 3,Porto Alegre
+150,05/24/2024,Cadeira Gamer,Móveis,3,417.75,1253.25,Cliente 25,Belo Horizonte
+151,06/15/2024,Teclado,Periféricos,1,2754.51,2754.51,Cliente 13,Fortaleza
+152,10/23/2023,Monitor,Informática,3,859.22,2577.66,Cliente 50,Brasília
+153,01/07/2024,Monitor,Informática,1,3392.63,3392.63,Cliente 25,Brasília
+154,04/26/2023,Headset,Periféricos,1,2158.58,2158.58,Cliente 27,Recife
+155,09/29/2023,HD Externo,Armazenamento,5,4026.64,20133.2,Cliente 30,Salvador
+156,11/29/2023,Impressora,Escritório,3,1846.92,5540.76,Cliente 50,Recife
+157,07/25/2023,Impressora,Escritório,3,2471.39,7414.17,Cliente 50,Recife
+158,02/01/2023,Notebook,Informática,2,948.04,1896.08,Cliente 28,Rio de Janeiro
+159,04/07/2023,Headset,Periféricos,4,3602.57,14410.28,Cliente 5,Recife
+160,07/31/2023,Mouse,Periféricos,4,179.47,717.88,Cliente 11,Salvador
+161,11/24/2023,HD Externo,Armazenamento,1,1416.99,1416.99,Cliente 29,Manaus
+162,02/22/2024,Cadeira Gamer,Móveis,5,1861.26,9306.3,Cliente 32,Salvador
+163,11/11/2023,HD Externo,Armazenamento,4,2604.67,10418.68,Cliente 14,Belo Horizonte
+164,07/01/2024,Mouse,Periféricos,3,1026.46,3079.38,Cliente 9,Salvador
+165,06/19/2024,Monitor,Informática,1,2401.13,2401.13,Cliente 6,Rio de Janeiro
+166,01/13/2024,Notebook,Informática,1,3498.18,3498.18,Cliente 4,Fortaleza
+167,04/19/2024,Mouse,Periféricos,3,4303.74,12911.22,Cliente 46,Belo Horizonte
+168,08/08/2024,HD Externo,Armazenamento,3,4116.16,12348.48,Cliente 45,Salvador
+169,06/11/2024,Webcam,Periféricos,4,1596.87,6387.48,Cliente 36,Belo Horizonte
+170,07/13/2023,Headset,Periféricos,5,1740.33,8701.65,Cliente 30,Curitiba
+171,09/22/2024,Headset,Periféricos,1,767.25,767.25,Cliente 28,Manaus
+172,04/21/2023,Mouse,Periféricos,2,2157.39,4314.78,Cliente 5,Brasília
+173,08/07/2023,Cadeira Gamer,Móveis,5,1640.98,8204.9,Cliente 50,Salvador
+174,08/26/2023,Notebook,Informática,1,1865.34,1865.34,Cliente 1,Recife
+175,12/09/2023,Teclado,Periféricos,4,2298.34,9193.36,Cliente 26,Recife
+176,07/31/2024,Teclado,Periféricos,4,458.23,1832.92,Cliente 13,Porto Alegre
+177,05/26/2024,Impressora,Escritório,5,3448.29,17241.45,Cliente 38,Manaus
+178,08/24/2023,Impressora,Escritório,4,2152.76,8611.04,Cliente 26,São Paulo
+179,03/06/2023,Cadeira Gamer,Móveis,4,647.55,2590.2,Cliente 3,Porto Alegre
+180,12/29/2023,Impressora,Escritório,2,4199.43,8398.86,Cliente 24,Fortaleza
+181,07/20/2023,Webcam,Periféricos,4,1724.86,6899.44,Cliente 29,Manaus
+182,04/23/2024,Teclado,Periféricos,1,2640.57,2640.57,Cliente 37,Salvador
+183,08/18/2023,Teclado,Periféricos,2,2942.85,5885.7,Cliente 42,Curitiba
+184,01/11/2024,Notebook,Informática,2,1013.49,2026.98,Cliente 38,Curitiba
+185,08/31/2023,Impressora,Escritório,5,4108.68,20543.4,Cliente 31,Belo Horizonte
+186,02/26/2023,Impressora,Escritório,3,3877.09,11631.27,Cliente 26,Brasília
+187,03/07/2024,Webcam,Periféricos,1,2654.27,2654.27,Cliente 12,Recife
+188,03/19/2024,Notebook,Informática,2,2944.41,5888.82,Cliente 16,Belo Horizonte
+189,03/11/2023,Notebook,Informática,2,4303.72,8607.44,Cliente 37,São Paulo
+190,07/30/2024,Headset,Periféricos,4,4069.85,16279.4,Cliente 7,Salvador
+191,10/18/2023,Headset,Periféricos,4,294.03,1176.12,Cliente 30,Fortaleza
+192,08/15/2024,Teclado,Periféricos,3,84.03,252.09,Cliente 42,Recife
+193,01/05/2023,Smartphone,Telefonia,2,485.48,970.96,Cliente 26,Recife
+194,05/28/2023,Webcam,Periféricos,2,257.32,514.64,Cliente 50,Salvador
+195,06/06/2023,Notebook,Informática,3,3689.83,11069.49,Cliente 23,Manaus
+196,03/17/2023,Headset,Periféricos,2,4666.56,9333.12,Cliente 34,São Paulo
+197,07/30/2024,Cadeira Gamer,Móveis,5,4216.0,21080.0,Cliente 37,Salvador
+198,03/06/2023,Monitor,Informática,2,3046.94,6093.88,Cliente 12,Curitiba
+199,01/07/2023,Smartphone,Telefonia,5,3379.34,16896.7,Cliente 23,Brasília
+200,09/04/2023,Monitor,Informática,4,3487.84,13951.36,Cliente 35,Rio de Janeiro
